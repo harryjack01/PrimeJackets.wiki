@@ -1,1 +1,1 @@
-[Prime Jackets](https://www.primejackets.com/) is helping its clients by manufacturing designer jackets and vests at an affordable price. We use the best quality material for all our products. We have a wide range of materials.
+Prime Jackets is helping its clients by manufacturing designer jackets and vests at an affordable price. We use the best quality material for all our products. We have a wide range of materials. visit: https://www.primejackets.com/
